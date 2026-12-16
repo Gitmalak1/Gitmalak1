@@ -105,15 +105,6 @@ A machine-learning project predicting protein properties from sequence-based fea
 
 ---
 
-## GitHub activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gitmalak1&show_icons=true&hide_border=true&bg_color=fff9f0&title_color=b9525e&icon_color=2f6f98&text_color=2d3448" alt="Malak's GitHub statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gitmalak1&layout=compact&hide_border=true&bg_color=fff9f0&title_color=b9525e&text_color=2d3448" alt="Most used languages" />
-
-</div>
 
 ---
 
