@@ -128,7 +128,6 @@ A machine-learning project predicting protein properties from sequence-based fea
 I'm interested in opportunities and collaborations around applied AI, LLM applications, RAG, machine learning and computer vision.
 
 - **Email:** [malakboughzala85@gmail.com](mailto:malakboughzala85@gmail.com)
-- **Phone:** +216 56 526 252
 - **Location:** Monastir, Tunisia
 - **GitHub:** [github.com/Gitmalak1](https://github.com/Gitmalak1)
 
